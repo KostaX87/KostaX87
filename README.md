@@ -19,7 +19,7 @@ I am a passionate Web3 enthusiast, developer, and crypto researcher exploring de
 
 ### 💬 Web3 Мысль Дня
 > «В Web3 мы доверяем коду, а не людям. Но код пишут люди, так что мы снова в тупике.»  
-> _Обновлено: 29.11.2026_
+> _Обновлено: 30.11.2026_
 
 <!-- QUOTE_END -->
 
